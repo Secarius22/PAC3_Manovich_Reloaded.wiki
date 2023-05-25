@@ -22,3 +22,8 @@ El software más tarde de su lanzamiento fue comprada por Adobe, eso le proporci
 ![](https://spc-international.com/store/modules//smartblog/images/13.jpg)
 ## Bibliografía
 * https://esdima.com/evolucion-del-photoshop-28-anos-cambiando-la-realidad/
+* https://es.wikipedia.org/wiki/Adobe_Photoshop
+* https://katekismo.com/la-historia-de-adobe-photoshop
+* https://grupo-deco.com/mx/blog/after-effects-en-el-cine/
+* https://es.wikipedia.org/wiki/Adobe_After_Effects#:~:text=After%20Effects%20fue%20originalmente%20desarrollado,1994%20introdujo%20aceleraci%C3%B3n%20para%20PowerPC.
+* https://www.industriaanimacion.com/2018/02/after-effects-cumple-25-anos/
